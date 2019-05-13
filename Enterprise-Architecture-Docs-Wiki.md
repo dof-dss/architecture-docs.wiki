@@ -1,4 +1,4 @@
-# architecture-docs wiki
+# architecture-docs
 
 ## Current Status
 
